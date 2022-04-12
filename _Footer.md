@@ -1,1 +1,0 @@
-![Imagem]https://prnt.sc/zI69GcZmSkQ6
